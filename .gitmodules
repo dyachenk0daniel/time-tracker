@@ -1,0 +1,6 @@
+[submodule "api"]
+	path = api
+	url = https://github.com/dyachenk0daniel/time-tracker-api
+[submodule "client"]
+	path = client
+	url = https://github.com/dyachenk0daniel/time-tracker-client
