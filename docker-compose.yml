@@ -28,6 +28,8 @@ services:
     build:
       context: ./client
       dockerfile: Dockerfile
+      args:
+        - VITE_API_BASE_URL=/api
     ports:
       - "80:80"
     depends_on:
